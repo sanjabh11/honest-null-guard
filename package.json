@@ -1,0 +1,22 @@
+{
+  "name": "honest-null-guard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synthetic evidence-receipt and abstention verifier.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test guard.test.mjs examples/site-actions.test.mjs evidence-state.test.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "receipt.schema.json",
+    "active.cap.xml",
+    "README.md",
+    "examples/site-actions.mjs"
+  ],
+  "license": "Apache-2.0"
+}

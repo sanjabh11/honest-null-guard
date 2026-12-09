@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>exercise-001</identifier><sender>exercise.basin.invalid</sender>
+  <sent>2030-07-01T06:00:00-00:00</sent><status>Exercise</status><msgType>Alert</msgType><scope>Public</scope><note>Exercise IHP-001: Fictional basin desk test</note>
+  <info><language>en</language><category>Met</category><event>Synthetic basin exercise</event><urgency>Unknown</urgency><severity>Unknown</severity><certainty>Unknown</certainty><expires>2030-07-01T08:00:00-00:00</expires><senderName>Fictional Basin Exercise Desk</senderName><headline>Fictional exercise bulletin; not a warning</headline></info>
+</alert>

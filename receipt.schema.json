@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "sha256",
+    "evidence"
+  ],
+  "properties": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "case_id",
+        "issuer",
+        "all_clear",
+        "authority",
+        "status",
+        "bulletin_id",
+        "duplicates",
+        "reason",
+        "utc",
+        "npt",
+        "ist"
+      ],
+      "properties": {
+        "schema": {
+          "const": 2
+        },
+        "case_id": {
+          "enum": [
+            "active",
+            "gauge",
+            "outage",
+            "expiry",
+            "mismatch",
+            "cancel",
+            "duplicate",
+            "skew",
+            "order"
+          ]
+        },
+        "issuer": {
+          "const": "Fictional Basin Exercise Desk"
+        },
+        "all_clear": {
+          "const": false
+        },
+        "authority": {
+          "const": false
+        },
+        "status": {
+          "enum": [
+            "UNKNOWN",
+            "ACTIVE_SYNTHETIC_RELAY"
+          ]
+        },
+        "bulletin_id": {
+          "type": "string"
+        },
+        "duplicates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reason": {
+          "type": "string"
+        },
+        "utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "npt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "ist": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}
