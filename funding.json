@@ -1,0 +1,60 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Sanjay Bhargava",
+    "email": "contact@igniteitserve.com",
+    "description": "India-based maintainer seeking support for reusable open-source evidence verification.",
+    "webpageUrl": {
+      "url": "https://github.com/sanjabh11"
+    }
+  },
+  "projects": [
+    {
+      "guid": "honest-null-guard",
+      "name": "honest-null-guard",
+      "description": "honest-null-guard is a zero-dependency Apache-2.0 verifier that helps civic and hazard apps avoid false all-clears when upstream evidence is missing, stale, withdrawn, invalid, or the upstream service returns HTTP 503. It requires Node 22+. Its public Linux CI run passed 18 tests at 756dc5d; a fresh local checkout also passed 18. A separate, unpublished synthetic Trip Card comparator has 12 measured zero-JavaScript HTML fixtures of 2,640–2,842 bytes each, dual IST/NPT review timestamps, and archived results of eight unit tests and 48 desktop browser checks. It exercises missing coverage, withdrawal and a 503 override of cached evidence. The guard examples use and test CAP 1.2 fixture handling; this is not a claim of official CAP feed integration, issuer authentication, or certification. No independent adoption or field performance is claimed.",
+      "webpageUrl": {
+        "url": "https://github.com/sanjabh11/honest-null-guard"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/sanjabh11/honest-null-guard"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "civic-tech",
+        "provenance",
+        "offline",
+        "accessibility",
+        "developer-tools"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "grant-contact",
+        "type": "other",
+        "description": "Grant administration and payment details to be arranged with the funder after approval. No banking details are published."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "foss-united-ihp-2027",
+        "status": "active",
+        "name": "FOSS United: reusable evidence verification and offline handoff, Jan–May 2027",
+        "amount": 550000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "grant-contact"
+        ],
+        "description": "Jan–May 2027: offline phone and reader tests; independent reuse; rights-gated replay (synthetic-only if not cleared); accessibility and security review; open handover.\nDemo: https://ihp-provenance-gate.netlify.app/\n105-second walkthrough: https://youtu.be/8TtUTtaimdU\nTranche 1 (Jan–Feb): ₹2,10,000 | Tranche 2 (Mar–Apr): ₹2,60,000 | Tranche 3 (May): ₹80,000.\nMonthly INR: Jan 80,000; Feb 130,000; Mar 115,000; Apr 145,000; May 80,000."
+      }
+    ]
+  }
+}
