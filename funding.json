@@ -6,7 +6,7 @@
     "role": "maintainer",
     "name": "Sanjay Bhargava",
     "email": "contact@igniteitserve.com",
-    "description": "India-based maintainer seeking support for reusable open-source evidence verification.",
+    "description": "India-based maintainer seeking support for reusable open-source evidence verification.\n\nDelivery and stewardship details for the funding plan:\nProposed Jan–May 2027 project grant (INR 550,000), payable against outputs, not adoption or forecast claims.\nJan–Feb | INR 210,000: publish the offline phone and cropped-screenshot test protocol, synthetic fixtures and device/accessibility matrix. Run consent-based reader checks where feasible; publish de-identified results or mark unrun checks explicitly.\nMar–Apr | INR 260,000: ship a reproducible integration example and verification receipt. Commission independent accessibility and security review, publish a findings and fixes summary, and record any external reproduction separately from adoption. The baseline is the public USGS replay and synthetic controls; add CHWRR historical material only after written reuse clearance.\nMay | INR 80,000: publish a tagged release with a test receipt, integration guide, issue templates and maintainer handover. The current maintainer will own issue triage and release notes after the grant. Plan one public FOSS United update in each funded calendar quarter.\nMonthly budget (INR): Jan 80,000; Feb 130,000; Mar 115,000; Apr 145,000; May 80,000. The request covers project delivery, evaluation and upkeep, not costs already covered by another award or in-kind tool benefit.\nSynthetic outage demo: https://ihp-provenance-gate.netlify.app/\n105-second walkthrough: https://youtu.be/8TtUTtaimdU",
     "webpageUrl": {
       "url": "https://github.com/sanjabh11"
     }
@@ -15,7 +15,7 @@
     {
       "guid": "honest-null-guard",
       "name": "honest-null-guard",
-      "description": "honest-null-guard is a zero-dependency Apache-2.0 verifier that helps civic and hazard apps avoid false all-clears when upstream evidence is missing, stale, withdrawn, invalid, or the upstream service returns HTTP 503. It requires Node 22+. Its public Linux CI run passed 18 tests at 756dc5d; a fresh local checkout also passed 18. A separate, unpublished synthetic Trip Card comparator has 12 measured zero-JavaScript HTML fixtures of 2,640–2,842 bytes each, dual IST/NPT review timestamps, and archived results of eight unit tests and 48 desktop browser checks. It exercises missing coverage, withdrawal and a 503 override of cached evidence. The guard examples use and test CAP 1.2 fixture handling; this is not a claim of official CAP feed integration, issuer authentication, or certification. No independent adoption or field performance is claimed.",
+      "description": "honest-null-guard is a zero-dependency Apache-2.0 Node.js 22+ utility for civic developers who need missing or withdrawn source evidence to stay unknown, not become an all-clear. Its reusable field check preserves valid zero and false values; it does not check freshness or authenticate issuers. Separate synthetic fixtures exercise CAP 1.2 lifecycle cases such as expiry and simulated source outage. Linux CI: 18/18 tests on Node 22.22.0 (https://github.com/sanjabh11/honest-null-guard/actions/runs/49260615871). Immutable offline replay: one reviewed USGS record and four labeled synthetic controls (https://github.com/sanjabh11/ihp-replay-pack/releases/tag/v1.0.0). A separate unpublished synthetic comparator has 12 zero-JavaScript fixtures of 2,640–2,842 bytes, dual IST/NPT review timestamps, and archived results of eight unit tests and 48 desktop browser checks. External adoption and field performance are not verified. This is not forecasting or an authorized warning system.",
       "webpageUrl": {
         "url": "https://github.com/sanjabh11/honest-null-guard"
       },
@@ -53,7 +53,7 @@
         "channels": [
           "grant-contact"
         ],
-        "description": "Jan–May 2027: offline phone and reader tests; independent reuse; rights-gated replay (synthetic-only if not cleared); accessibility and security review; open handover.\nDemo: https://ihp-provenance-gate.netlify.app/\n105-second walkthrough: https://youtu.be/8TtUTtaimdU\nTranche 1 (Jan–Feb): ₹2,10,000 | Tranche 2 (Mar–Apr): ₹2,60,000 | Tranche 3 (May): ₹80,000.\nMonthly INR: Jan 80,000; Feb 130,000; Mar 115,000; Apr 145,000; May 80,000."
+        "description": "Jan–Feb INR 210,000: publish offline phone and reader test protocol and results or gaps. Mar–Apr INR 260,000: publish a reproducible integration and independent accessibility/security findings; use USGS and synthetic data unless rights are cleared. May INR 80,000: tagged release, integration guide and maintenance handover. One public update per funded quarter. Demo: https://ihp-provenance-gate.netlify.app/ | Walkthrough: https://youtu.be/8TtUTtaimdU"
       }
     ]
   }
